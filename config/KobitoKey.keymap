@@ -88,6 +88,11 @@
             bindings = <&kp LEFT_SHIFT>;
         };
 
+        combo_alt {
+            key-positions = <21 22>;
+            bindings = <&kp LEFT_ALT>;
+        };
+
         combo_ctrl {
             key-positions = <30 31>;
             bindings = <&kp LCTRL>;
